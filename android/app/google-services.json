@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "708145780993",
+    "project_id": "fetch-products-31078",
+    "storage_bucket": "fetch-products-31078.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:708145780993:android:efd5be0be337d6f7cea300",
+        "android_client_info": {
+          "package_name": "com.fetchproducts"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "708145780993-mmk3rdf28bu8ugfhe6hklf7sjedl5vpr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fetchproducts",
+            "certificate_hash": "64923c4b6fcf9f5e498e6b48c6cf7f49adceb94c"
+          }
+        },
+        {
+          "client_id": "708145780993-s4mce5inocuj3rlk12402v4f8gkuak6g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANx9sI3lJxvnJHFPFhyDM_7BC2wQ0kbhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "708145780993-s4mce5inocuj3rlk12402v4f8gkuak6g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
